@@ -47,7 +47,7 @@ class RSSPoller:
     def deduplicate_urls(self, articles: List[Dict[str, str]]) -> List[Dict[str, str]]:
         """Remove duplicate URLs (additional deduplication if needed)."""
         seen = set()
-        unique_articles = []
+        unique_articles = []    
         for article in articles:
             if article['url'] not in seen:
                 unique_articles.append(article)
